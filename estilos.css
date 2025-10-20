@@ -1,0 +1,131 @@
+
+:root {
+    --color-fondo-claro: #f4f4f9;
+    --color-principal: #ffffff;
+    --color-texto: #000;
+    --color-header: #333;
+    --color-fondo-oscuro: #2E2929;
+    --color-fondo-seccion: #2E2929;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-fondo-claro);
+    color: var(--color-texto);
+    margin: 0;
+    padding: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Estilo para el contenedor principal*/
+#formulario-principal {
+    max-width: 600px; 
+    margin: 20px auto;
+    padding: 30px;
+    background-color: var(--color-principal);
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    background-color: var(--color-header);
+    color: white;
+    padding: 20px;
+    border-radius: 8px 8px 0 0;
+    text-align: center;
+    margin: -30px -30px 20px -30px;
+}
+
+/* Estilos de la sección de servicios*/
+.contenedor-servicios {
+    font-family: Arial, sans-serif;
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    font-weight: bold
+}
+
+.servicio-cuadro {
+    flex: 1; /* Para que todos ocupen el mismo espacio */
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    /* Estilo de los cuadros individuales */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.uno { background-color: #f6ffed; border: 1px solid #91d5ff; }
+.dos { background-color: #f6ffed; border: 1px solid #91d5ff; }
+.tres { background-color: #f6ffed; border: 1px solid #91d5ff; }
+
+/* Estilos de campos y botones */
+.campo { margin-bottom: 15px; }
+label { display: block; margin-bottom: 5px; font-weight: bold; }
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+#btn-enviar, #btn-cambiar-color {
+    font-family: Arial, sans-serif;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#btn-cambiar-color {
+    background-color: #0056b3;
+    color: white;
+    font-weight: bold;
+}
+
+#btn-enviar {
+    background-color: #0056b3;
+    color: white;
+    width: 100%;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* --- ESTILOS MODO OSCURO --- */
+
+body.modo-oscuro {
+    background-color: var(--color-fondo-oscuro);
+    color: #ecf0f1; /* Texto blanco suave */
+}
+
+body.modo-oscuro #formulario-principal {
+    background-color: var(--color-fondo-seccion);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+body.modo-oscuro header {
+    background-color: #333;
+}
+
+body.modo-oscuro h2 {
+    color: #ecf0f1;
+}
+
+/* Cambiar colores de los cuadros de servicio en modo oscuro */
+body.modo-oscuro .uno { background-color: #4c8368; border-color: #6aa78b; }
+body.modo-oscuro .dos { background-color: #4c8368; border-color: #6aa78b; }
+body.modo-oscuro .tres { background-color: #4c8368; border-color: #6aa78b; }
+
+/* Mensaje de Éxito */
+#mensaje-exito {
+    max-width: 600px; 
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}
